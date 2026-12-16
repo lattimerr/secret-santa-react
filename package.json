@@ -1,12 +1,13 @@
 {
-  "name": "winter-giving-secret-santa",
+  "name": "iee-giving",
   "private": true,
   "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "deploy": "npm run build && wrangler pages deploy dist --project-name=secret-santa-react"
   },
   "dependencies": {
     "@vitejs/plugin-react": "latest",
@@ -15,5 +16,7 @@
     "react-dom": "latest",
     "lucide-react": "^0.468.0"
   },
-  "devDependencies": {}
+  "devDependencies": {
+    "wrangler": "latest"
+  }
 }
