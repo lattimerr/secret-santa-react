@@ -1,4 +1,4 @@
-name = "winter-giving-secret-santa"
+name = "secret-santa-react"
 pages_build_output_dir = "./dist"
 compatibility_date = "2026-12-16"
 
