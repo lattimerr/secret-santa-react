@@ -1,0 +1,9 @@
+name = "winter-giving-secret-santa"
+pages_build_output_dir = "./dist"
+compatibility_date = "2026-12-16"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "winter-giving-db"
+database_id = "8e52823a-3833-4c10-bdb0-a95cec983eb6"
+migrations_dir = "migrations"
